@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T13:10:57Z",
+  "generated_at": "2026-12-17T13:16:31Z",
   "installation_id": "72ddeef0-cf4f-4486-af51-4d3d352b00c2",
   "integrity_flags": [],
-  "log_head_hash": "0b0b5f5027f3e68b43968b4523b643bd161c9ac5632c267578326e07deda6c48",
-  "log_head_seq": 102,
-  "previous_commit": "cf3d40749d54af7d4134b5d919ec93b181db75f1",
-  "previous_snapshot_hash": "f4a985cbb6fdcc4e567d936a9475dafaa346ed95e1a9dc32416bd3b79e646bc2",
+  "log_head_hash": "02d3d8f9ff5299612a8323688acdeabcc4c084a42ad910a53b7639075f3420dd",
+  "log_head_seq": 116,
+  "previous_commit": "d024677584ed6a3ba36ab3f8fcb0e583cd9b1d3d",
+  "previous_snapshot_hash": "89b8b17df46dffcbcc26fa98a9f9b9e09c730def6791793288359925ac736087",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "5d96dbdd-92c8-4ae1-9a66-25bfd7871877",
+  "snapshot_id": "95015ad6-c635-4931-a6f2-60ccf00c84f7",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -644,7 +644,7 @@
           },
           {
             "activity_id": "m5-match-dunders",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 6,
               "score": 6
@@ -689,7 +689,7 @@
           },
           {
             "activity_id": "m5-predict-str-repr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -708,7 +708,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m5-dunder-methods"
       },
       {
@@ -822,7 +825,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 394
+    "xp_total": 404
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
